@@ -1,0 +1,30 @@
+Project Title: Personal Portfolio Website
+
+About Project:
+I have created this personal portfolio website to show my skills,
+projects, and contact details in a simple and professional way.
+This website helps others understand who I am and what work I can do.
+
+Technologies Used:
+I used HTML for structure, CSS for design, and JavaScript for
+interactivity and form validation.
+
+Features:
+My portfolio website is fully responsive, so it works properly on
+mobile, tablet, and desktop devices.
+I added basic animations and hover effects to make the website
+more interactive.
+The contact form has validation, so it does not submit empty data.
+
+Responsiveness:
+I made the website responsive using CSS so the layout adjusts
+automatically for different screen sizes.
+
+Challenges Faced:
+While making this project, I faced some difficulty in making the
+layout responsive and validating the contact form, but I solved
+these using CSS and JavaScript.
+
+Conclusion:
+This project helped me improve my web development skills and
+understand how to build a complete responsive portfolio website.
